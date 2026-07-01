@@ -1,6 +1,5 @@
 # Expense Tracker App — Starter Project
 
-Selamat datang di *starter project* submission kelas **Front-End Web Pemula**! 🎉
 
 Proyek ini sudah dilengkapi dengan tampilan HTML dan CSS yang siap pakai. Tugas Anda adalah melengkapi logika JavaScript-nya di berkas `main.js` agar aplikasi berfungsi sepenuhnya.
 
